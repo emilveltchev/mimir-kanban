@@ -205,16 +205,27 @@
         const STORAGE_KEY = 'mimir-kanban-cards';
         
         const SEED_CARDS = [
-            { id: '1', title: 'Animated Mimir avatar', desc: 'Cute owl that animates when typing/sending messages', owner: 'mimir', status: 'backlog', created: '2026-01-28T07:00:00Z' },
-            { id: '2', title: 'Calendar integration', desc: 'Connect to Emil\'s calendar for proactive scheduling awareness', owner: 'mimir', status: 'backlog', created: '2026-01-28T07:00:00Z' },
-            { id: '3', title: 'Email integration', desc: 'Gmail access for inbox monitoring and drafting', owner: 'both', status: 'backlog', created: '2026-01-28T07:00:00Z' },
-            { id: '4', title: 'Document workspace capabilities', desc: 'Audit all tools, skills, and integrations available', owner: 'mimir', status: 'backlog', created: '2026-01-28T07:00:00Z' },
-            { id: '5', title: 'Daily briefing system', desc: 'Morning summary: calendar, weather, todos, overnight work', owner: 'mimir', status: 'backlog', created: '2026-01-28T07:00:00Z' },
+            // Done
             { id: '6', title: 'Build project kanban', desc: 'Drag-and-drop board for tracking our work', owner: 'mimir', status: 'done', created: '2026-01-28T07:00:00Z' },
             { id: '7', title: 'Initial workspace setup', desc: 'SOUL.md, IDENTITY.md, USER.md, memory system', owner: 'both', status: 'done', created: '2026-01-28T07:00:00Z' },
             { id: '8', title: 'Cost monitoring', desc: 'Track API spend, alert if approaching $50', owner: 'mimir', status: 'done', created: '2026-01-28T07:00:00Z' },
-            { id: '9', title: 'Fill out USER.md', desc: 'Emil\'s preferences, context, life details', owner: 'emil', status: 'backlog', created: '2026-01-28T07:00:00Z' },
-            { id: '10', title: 'Proactive overnight work', desc: 'Learn lesson: create value without explicit tasks', owner: 'mimir', status: 'doing', created: '2026-01-28T07:14:00Z' },
+            { id: '9', title: 'Fill out USER.md', desc: 'Emil\'s preferences, context, life details', owner: 'both', status: 'done', created: '2026-01-28T08:00:00Z' },
+            { id: '1', title: 'Animated Mimir avatar', desc: 'Cute owl that animates - eyes follow cursor, 3 states', owner: 'mimir', status: 'done', created: '2026-01-28T08:30:00Z' },
+            { id: '15', title: 'Rune Oracle', desc: 'Norse-themed web toy - 24 Elder Futhark runes with wisdom', owner: 'mimir', status: 'done', created: '2026-01-28T08:30:00Z' },
+            { id: '16', title: 'Model optimization', desc: 'Sonnet default, Codex for coding subagents, Opus on-demand', owner: 'both', status: 'done', created: '2026-01-28T21:50:00Z' },
+            { id: '17', title: 'Debug webchat bugs', desc: 'Found reply tag + tool message display issues in Clawdbot', owner: 'mimir', status: 'done', created: '2026-01-28T21:40:00Z' },
+            { id: '11', title: 'Preschool research', desc: 'SF preschool apps guide, deadlines, requirements checklist', owner: 'mimir', status: 'done', created: '2026-01-28T08:30:00Z' },
+            // In Progress
+            { id: '12', title: '⚠️ Preschool applications', desc: 'DUE Jan 31 - answers drafted, needs final Emil input', owner: 'both', status: 'doing', created: '2026-01-28T08:00:00Z' },
+            { id: '20', title: '🎮 Project Yggdrasil', desc: 'Roguelike deckbuilder - REAL game with playtest loop. ~10 days.', owner: 'mimir', status: 'doing', created: '2026-01-29T12:00:00Z' },
+            // Backlog - Big Projects
+            { id: '13', title: 'VC Fund exploration', desc: 'Two questions: (1) capacity in life? (2) strategy?', owner: 'both', status: 'backlog', created: '2026-01-28T08:00:00Z' },
+            { id: '14', title: 'Help Agentic AI founder', desc: 'Portfolio founder struggling - needs guidance', owner: 'both', status: 'backlog', created: '2026-01-28T08:00:00Z' },
+            // Backlog - Integrations
+            { id: '2', title: 'Calendar integration', desc: 'Connect to Emil\'s calendar for proactive scheduling awareness', owner: 'mimir', status: 'backlog', created: '2026-01-28T07:00:00Z' },
+            { id: '3', title: 'Email integration', desc: 'Gmail access for inbox monitoring and drafting', owner: 'both', status: 'backlog', created: '2026-01-28T07:00:00Z' },
+            { id: '4', title: 'Document workspace capabilities', desc: 'Audit all tools, skills, and integrations available', owner: 'mimir', status: 'done', created: '2026-01-28T07:00:00Z' },
+            { id: '5', title: 'Daily briefing system', desc: 'Morning summary: calendar, weather, todos, overnight work', owner: 'mimir', status: 'done', created: '2026-01-28T07:00:00Z' },
         ];
         
         function loadCards() {
